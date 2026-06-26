@@ -1,0 +1,6 @@
+{
+  "name": "Innova Dental Clinic",
+  "description": "Premium luxury dental clinic website for Innova Dental Clinic, Karachi, Pakistan. Built with React, Tailwind CSS, and Framer Motion, featuring interactive scheduling, smile galleries, and modern medical tech highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
